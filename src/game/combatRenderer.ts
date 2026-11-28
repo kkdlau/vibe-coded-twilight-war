@@ -177,15 +177,15 @@ export function drawPickup(ctx: CanvasRenderingContext2D, pk: PickupItem) {
     ctx.rotate(-0.42);
     const gk = pk.gunDef.kind;
     if (gk === 'sniper') {
-      // 木托深藍鋼管 + 放大鏡瞄準器
-      ctx.fillStyle = '#B45309';
+      // 經典橘木槍托護木 + 長深鋼藍槍管 + 頂置大型藍鋼狙擊鏡
+      ctx.fillStyle = '#D97706';
       ctx.strokeStyle = '#020617';
       ctx.lineWidth = 1.8;
       ctx.beginPath();
       ctx.moveTo(-18, 1);
       ctx.lineTo(-10, -1);
-      ctx.lineTo(6, -1);
-      ctx.lineTo(6, 3.5);
+      ctx.lineTo(7, -1);
+      ctx.lineTo(7, 3.6);
       ctx.lineTo(-6, 4);
       ctx.lineTo(-9, 9);
       ctx.lineTo(-12, 8);
@@ -195,36 +195,54 @@ export function drawPickup(ctx: CanvasRenderingContext2D, pk: PickupItem) {
       ctx.fill();
       ctx.stroke();
 
-      ctx.fillStyle = '#1E3A5F';
-      ctx.fillRect(-2, -3.5, 22, 3.4);
-      ctx.strokeRect(-2, -3.5, 22, 3.4);
+      ctx.strokeStyle = '#F59E0B';
+      ctx.lineWidth = 1.1;
+      ctx.beginPath();
+      ctx.moveTo(-9, 0.4);
+      ctx.lineTo(5.5, 0.4);
+      ctx.stroke();
 
-      // 大型藍鋼狙擊鏡
+      ctx.strokeStyle = '#020617';
+      ctx.lineWidth = 1.7;
       ctx.fillStyle = '#1E3A5F';
-      ctx.fillRect(-7, -8.8, 14, 4.2);
-      ctx.strokeRect(-7, -8.8, 14, 4.2);
+      ctx.fillRect(-2, -3.5, 22, 3.3);
+      ctx.strokeRect(-2, -3.5, 22, 3.3);
+      ctx.fillStyle = '#64748B';
+      ctx.fillRect(-1, -3, 20, 0.9);
+
+      // 雙鏡環＋大型深藍鋼狙擊鏡
+      ctx.fillStyle = '#0F172A';
+      ctx.fillRect(-3.5, -5.2, 2.2, 2.2);
+      ctx.fillRect(3.5, -5.2, 2.2, 2.2);
+      ctx.fillStyle = '#1E3A5F';
+      ctx.fillRect(-7.5, -9, 15, 4.4);
+      ctx.strokeRect(-7.5, -9, 15, 4.4);
+      ctx.fillStyle = '#93C5FD';
+      ctx.fillRect(-6, -8, 12, 1.1);
       ctx.fillStyle = '#38BDF8';
       ctx.beginPath();
-      ctx.arc(-6.8, -6.7, 2.1, 0, Math.PI * 2);
-      ctx.arc(6.8, -6.7, 2.2, 0, Math.PI * 2);
+      ctx.arc(-7.2, -6.8, 2.1, 0, Math.PI * 2);
+      ctx.arc(7.3, -6.8, 2.3, 0, Math.PI * 2);
       ctx.fill();
     } else if (gk === 'shotgun') {
-      // 紅木托＋橘棕護木＋深鋼槍管
+      // 紅橘木托＋橘棕護木泵動＋深鋼藍槍管
       ctx.fillStyle = '#1E3A5F';
       ctx.strokeStyle = '#020617';
       ctx.lineWidth = 1.7;
       ctx.fillRect(-4, -3.5, 22, 3.4);
       ctx.strokeRect(-4, -3.5, 22, 3.4);
+      ctx.fillStyle = '#64748B';
+      ctx.fillRect(-3, -2.9, 20, 0.9);
 
-      ctx.fillStyle = '#0F172A';
-      ctx.fillRect(-8, -3.5, 11, 5.5);
-      ctx.strokeRect(-8, -3.5, 11, 5.5);
+      ctx.fillStyle = '#1E293B';
+      ctx.fillRect(-8, -3.5, 11, 5.4);
+      ctx.strokeRect(-8, -3.5, 11, 5.4);
+
+      ctx.fillStyle = '#EA580C';
+      ctx.fillRect(3, -0.4, 11, 3.9);
+      ctx.strokeRect(3, -0.4, 11, 3.9);
 
       ctx.fillStyle = '#C2410C';
-      ctx.fillRect(3, -0.5, 11, 4);
-      ctx.strokeRect(3, -0.5, 11, 4);
-
-      ctx.fillStyle = '#B45309';
       ctx.beginPath();
       ctx.moveTo(-18, 2);
       ctx.lineTo(-8, -2);
@@ -235,8 +253,8 @@ export function drawPickup(ctx: CanvasRenderingContext2D, pk: PickupItem) {
       ctx.fill();
       ctx.stroke();
     } else if (gk === 'rifle') {
-      // 黑色 M4 步槍＋提把＋前準星＋彎彈匣
-      ctx.fillStyle = '#0F172A';
+      // 鋼藍 M4 卡賓槍＋提把＋三角準星＋彎彈匣
+      ctx.fillStyle = '#1E293B';
       ctx.strokeStyle = '#020617';
       ctx.lineWidth = 1.7;
       ctx.beginPath();
@@ -248,45 +266,52 @@ export function drawPickup(ctx: CanvasRenderingContext2D, pk: PickupItem) {
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
-      ctx.fillRect(-7, -3, 19, 5.5);
-      ctx.strokeRect(-7, -3, 19, 5.5);
-      ctx.fillRect(12, -1.8, 8, 2.5);
-      ctx.strokeRect(12, -1.8, 8, 2.5);
+      ctx.fillRect(-7, -3, 19, 5.4);
+      ctx.strokeRect(-7, -3, 19, 5.4);
+      ctx.fillStyle = '#64748B';
+      ctx.fillRect(-6, -2.2, 17, 1.1);
+      ctx.fillStyle = '#334155';
+      ctx.fillRect(12, -1.8, 8.5, 2.5);
+      ctx.strokeRect(12, -1.8, 8.5, 2.5);
       ctx.beginPath();
       ctx.moveTo(-5, -3);
       ctx.lineTo(-3.5, -6.5);
       ctx.lineTo(3, -6.5);
       ctx.lineTo(4, -3);
+      ctx.strokeStyle = '#020617';
       ctx.stroke();
       ctx.beginPath();
       ctx.moveTo(13, -1.8);
       ctx.lineTo(14.5, -5.5);
       ctx.lineTo(16, -1.8);
-      ctx.fill();
       ctx.fillStyle = '#1E293B';
+      ctx.fill();
+      ctx.fillStyle = '#334155';
       ctx.beginPath();
-      ctx.moveTo(1, 2.5);
-      ctx.lineTo(5, 2.5);
-      ctx.lineTo(7, 11.5);
-      ctx.lineTo(3, 12);
+      ctx.moveTo(1, 2.4);
+      ctx.lineTo(5, 2.4);
+      ctx.lineTo(7, 11.4);
+      ctx.lineTo(3, 11.9);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
     } else {
-      // 深黑軍用小槍
-      ctx.fillStyle = '#0F172A';
+      // 經典亮澤鋼藍半自動手槍
+      ctx.fillStyle = '#1E293B';
       ctx.strokeStyle = '#020617';
       ctx.lineWidth = 1.8;
-      ctx.fillRect(-9, -6, 20, 6);
-      ctx.strokeRect(-9, -6, 20, 6);
-      ctx.fillStyle = '#334155';
-      ctx.fillRect(-8, -5, 17, 2.5);
-      ctx.fillStyle = '#020617';
+      ctx.fillRect(-9, -6, 20, 5.8);
+      ctx.strokeRect(-9, -6, 20, 5.8);
+      ctx.fillStyle = '#475569';
+      ctx.fillRect(-8, -5.2, 18, 2.4);
+      ctx.fillStyle = '#94A3B8';
+      ctx.fillRect(-7.5, -5, 16, 0.9);
+      ctx.fillStyle = '#0F172A';
       ctx.beginPath();
-      ctx.moveTo(-8, 0);
-      ctx.lineTo(-2, 0);
-      ctx.lineTo(-4, 9.5);
-      ctx.lineTo(-10, 9);
+      ctx.moveTo(-8, -0.2);
+      ctx.lineTo(-2, -0.2);
+      ctx.lineTo(-4, 9.2);
+      ctx.lineTo(-10, 8.7);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
@@ -294,37 +319,51 @@ export function drawPickup(ctx: CanvasRenderingContext2D, pk: PickupItem) {
   } else if (pk.kind === 'melee' && pk.meleeDef) {
     const mk = pk.meleeDef.kind;
     if (mk === 'shield') {
-      // 放置於地面的戰術防彈盾（實心裝甲盾體＋觀察窗＋金屬鉚釘）
+      // 地面錐形六角亮澤鋼藍防彈盾＋銀白外框與斜向玻璃反光
       ctx.rotate(-0.28);
-      ctx.fillStyle = '#0F172A';
-      ctx.strokeStyle = '#64748B';
-      ctx.lineWidth = 2.0;
       ctx.beginPath();
-      ctx.roundRect(-11, -14, 22, 28, 5);
+      ctx.moveTo(0, -14.5);
+      ctx.lineTo(10.5, -10.5);
+      ctx.lineTo(9, 8.5);
+      ctx.lineTo(0, 14.5);
+      ctx.lineTo(-9, 8.5);
+      ctx.lineTo(-10.5, -10.5);
+      ctx.closePath();
+      ctx.fillStyle = '#1E293B';
       ctx.fill();
+      ctx.strokeStyle = '#020617';
+      ctx.lineWidth = 2.0;
       ctx.stroke();
 
-      ctx.fillStyle = '#1E293B';
       ctx.beginPath();
-      ctx.roundRect(-8.5, -11.5, 17, 23, 3.5);
+      ctx.moveTo(0, -12.3);
+      ctx.lineTo(8.3, -8.9);
+      ctx.lineTo(7, 7);
+      ctx.lineTo(0, 12.1);
+      ctx.lineTo(-7, 7);
+      ctx.lineTo(-8.3, -8.9);
+      ctx.closePath();
+      ctx.fillStyle = '#334155';
       ctx.fill();
+      ctx.strokeStyle = '#CBD5E1';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
 
-      ctx.strokeStyle = '#38BDF8';
-      ctx.lineWidth = 1.4;
-      ctx.strokeRect(-7, -9.5, 14, 19);
-
-      ctx.fillStyle = '#020617';
-      ctx.fillRect(-5.5, -7, 11, 4.2);
-      ctx.fillStyle = '#BAE6FD';
-      ctx.fillRect(-4, -5.8, 8, 1.8);
-
-      ctx.fillStyle = '#94A3B8';
+      ctx.strokeStyle = '#E2E8F0';
+      ctx.lineWidth = 1.8;
+      ctx.lineCap = 'round';
       ctx.beginPath();
-      ctx.arc(-4.5, 6.5, 1.3, 0, Math.PI * 2);
-      ctx.arc(4.5, 6.5, 1.3, 0, Math.PI * 2);
-      ctx.fill();
+      ctx.moveTo(-5.5, -6);
+      ctx.lineTo(4.5, 4);
+      ctx.stroke();
+      ctx.strokeStyle = '#BAE6FD';
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(-4, -8.8);
+      ctx.lineTo(4, -8.8);
+      ctx.stroke();
     } else if (mk === 'claw') {
-      // 地面雙爪並排（左右各一具深藍護腕＋三根彎曲銀爪）
+      // 地面雙爪並排（對稱深藍鋼護腕＋三根纖細彎曲銀爪）
       for (const side of [-1, 1]) {
         ctx.save();
         ctx.translate(side * 9, 4);
@@ -336,11 +375,11 @@ export function drawPickup(ctx: CanvasRenderingContext2D, pk: PickupItem) {
 
         for (const bx of [-4, 0, 4]) {
           ctx.beginPath();
-          ctx.moveTo(bx - 1.4, 0);
-          ctx.quadraticCurveTo(bx - side * 1.5, -9, bx + side * 2.2, -16);
-          ctx.quadraticCurveTo(bx + 1.5, -8, bx + 1.4, 0);
+          ctx.moveTo(bx - 1.3, 0);
+          ctx.quadraticCurveTo(bx - side * 1.4, -9, bx + side * 2.2, -16);
+          ctx.quadraticCurveTo(bx + 1.4, -8, bx + 1.3, 0);
           ctx.closePath();
-          ctx.fillStyle = '#E2E8F0';
+          ctx.fillStyle = '#F8FAFC';
           ctx.fill();
           ctx.stroke();
         }
@@ -413,21 +452,31 @@ export function drawPickup(ctx: CanvasRenderingContext2D, pk: PickupItem) {
       ctx.arc(-19.7, -0.7, 1.1, 0, Math.PI * 2);
       ctx.fill();
     } else {
-      // 弧形黑脊亮銀刃戰術小刀
+      // 弧形暗鋼脊＋亮銀刃經典短刃
       ctx.rotate(-0.52);
       ctx.beginPath();
-      ctx.moveTo(-1, -3);
-      ctx.quadraticCurveTo(8, -3.5, 16, 0.5);
-      ctx.quadraticCurveTo(8, 3.2, -1, 2.8);
+      ctx.moveTo(-1, -2.8);
+      ctx.quadraticCurveTo(8, -3.4, 16, 0.4);
+      ctx.quadraticCurveTo(8, 3.2, -1, 2.7);
       ctx.closePath();
-      ctx.fillStyle = '#E2E8F0';
+      ctx.fillStyle = '#F8FAFC';
       ctx.fill();
       ctx.strokeStyle = '#020617';
       ctx.lineWidth = 1.8;
       ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(-0.8, -2.5);
+      ctx.quadraticCurveTo(8, -3.0, 15, 0.1);
+      ctx.quadraticCurveTo(7.5, -0.4, -0.8, 0.1);
+      ctx.closePath();
       ctx.fillStyle = '#1E293B';
-      ctx.fillRect(-13, -2.5, 11, 5);
-      ctx.strokeRect(-13, -2.5, 11, 5);
+      ctx.fill();
+      ctx.fillStyle = '#0F172A';
+      ctx.fillRect(-3.5, -4, 2.5, 8);
+      ctx.strokeRect(-3.5, -4, 2.5, 8);
+      ctx.fillStyle = '#1E293B';
+      ctx.fillRect(-13, -2.3, 9.5, 4.6);
+      ctx.strokeRect(-13, -2.3, 9.5, 4.6);
     }
   } else if (pk.kind === 'ammo') {
     ctx.fillStyle = 'rgba(0, 0, 0, 0.4)';
@@ -1046,7 +1095,7 @@ export function drawCharacter(ctx: CanvasRenderingContext2D, params: CharacterRe
     ctx.rotate(tilt);
     ctx.translate(bodyR * 0.32, 0);
 
-    ctx.fillStyle = gunKind === 'sniper' || gunKind === 'shotgun' ? '#B45309' : '#0F172A';
+    ctx.fillStyle = gunKind === 'sniper' ? '#D97706' : gunKind === 'shotgun' ? '#C2410C' : '#1E293B';
     ctx.strokeStyle = '#020617';
     ctx.lineWidth = 1.6;
     ctx.fillRect(bodyR * 0.52, -3.2, gunLen, 6.4);
@@ -1054,7 +1103,7 @@ export function drawCharacter(ctx: CanvasRenderingContext2D, params: CharacterRe
     ctx.fillStyle = gunKind === 'sniper' || gunKind === 'shotgun' ? '#1E3A5F' : '#334155';
     ctx.fillRect(bodyR * 0.52 + 8, -2.2, gunLen - 8, 4.4);
     if (gunKind === 'sniper') {
-      ctx.fillStyle = '#38BDF8';
+      ctx.fillStyle = '#93C5FD';
       ctx.fillRect(bodyR * 0.52 + 6, -5, 10, 2.5);
     }
 
@@ -1073,75 +1122,84 @@ export function drawCharacter(ctx: CanvasRenderingContext2D, params: CharacterRe
     ctx.restore();
   } else if (holdingMelee) {
     if (meleeKind === 'claw') {
+      // 雙爪必須向前伸出並微微向內弧收（嚴格兩手）
       const lunge = attackAnimKind === 'claw' && attackAnimProgress > 0 ? Math.sin(attackAnimProgress * Math.PI) : 0;
       const rx = bodyR * 1.01 + armSwing * 0.72 + lunge * 14;
       const ry = bodyR * 0.78 - lunge * 6;
       const lx = bodyR * 1.01 - armSwing * 0.72 + lunge * 14;
       const ly = -bodyR * 0.78 + lunge * 6;
 
+      drawGrip(rx, ry, 1);
+      drawGrip(lx, ly, -1);
+
       for (const [hx, hy, dir] of [
         [rx, ry, -1],
         [lx, ly, 1],
       ] as const) {
+        ctx.save();
         ctx.fillStyle = '#1E3A8A';
         ctx.strokeStyle = '#020617';
         ctx.lineWidth = 1.4;
-        ctx.fillRect(hx - 4, hy - 5, 8, 10);
-        ctx.strokeRect(hx - 4, hy - 5, 8, 10);
-        for (const oy of [-3.5, 0, 3.5]) {
+        ctx.beginPath();
+        ctx.roundRect(hx - 3.6, hy - 4.6, 7.6, 9.2, 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.strokeStyle = '#60A5FA';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(hx - 1.5, hy - 3.2);
+        ctx.lineTo(hx - 1.5, hy + 3.2);
+        ctx.stroke();
+
+        ctx.strokeStyle = '#020617';
+        ctx.lineWidth = 1.35;
+        for (const oy of [-3.3, 0, 3.3]) {
           ctx.beginPath();
-          ctx.moveTo(hx + 2, hy + oy - 1);
-          ctx.quadraticCurveTo(hx + 11, hy + oy + dir * 2, hx + 16, hy + oy + dir * 3.5);
-          ctx.quadraticCurveTo(hx + 9, hy + oy + 1.4, hx + 2, hy + oy + 1.2);
+          ctx.moveTo(hx + 2.2, hy + oy - 0.9);
+          ctx.quadraticCurveTo(hx + 11, hy + oy + dir * 1.8, hx + 16.8, hy + oy + dir * 3.8);
+          ctx.quadraticCurveTo(hx + 9.2, hy + oy + 1.1, hx + 2.2, hy + oy + 0.9);
           ctx.closePath();
-          ctx.fillStyle = '#E2E8F0';
+          ctx.fillStyle = oy === 0 ? '#F8FAFC' : '#E2E8F0';
           ctx.fill();
           ctx.stroke();
         }
+        ctx.restore();
       }
-      drawGrip(rx, ry, 1);
-      drawGrip(lx, ly, -1);
     } else if (meleeKind === 'shield') {
-      // 手持戰術防彈盾：置於身前正弧方向（左鍵推擊時雙手同步前頂）
+      // 手持輕薄鋼鐵弧盾：置於身前正弧方向（輕薄流線，嚴格兩手握持）
       const bashLunge = attackAnimKind === 'shield' && attackAnimProgress > 0 ? Math.sin(attackAnimProgress * Math.PI) : 0;
-      const gripX = bodyR * 1.34 + bashLunge * 7;
-      drawGrip(gripX, -bodyR * 0.57, -1);
-      drawGrip(gripX, bodyR * 0.57, 1);
+      const gripX = bodyR * 1.32 + bashLunge * 7;
+      drawGrip(gripX, -bodyR * 0.54, -1);
+      drawGrip(gripX, bodyR * 0.54, 1);
 
-      const shieldFrontX = bodyR * 1.65 + bashLunge * 8;
-      const halfSpan = bodyR * 1.12;
+      const shieldFrontX = bodyR * 1.62 + bashLunge * 8;
+      const halfSpan = bodyR * 1.14;
       ctx.save();
       ctx.beginPath();
-      ctx.moveTo(shieldFrontX - 4, -halfSpan);
-      ctx.quadraticCurveTo(shieldFrontX + 5.5, 0, shieldFrontX - 4, halfSpan);
-      ctx.lineTo(shieldFrontX - 9, halfSpan * 0.92);
-      ctx.quadraticCurveTo(shieldFrontX + 0.5, 0, shieldFrontX - 9, -halfSpan * 0.92);
+      ctx.moveTo(shieldFrontX - 4.2, -halfSpan);
+      ctx.quadraticCurveTo(shieldFrontX + 4.8, 0, shieldFrontX - 4.2, halfSpan);
+      ctx.lineTo(shieldFrontX - 6.8, halfSpan * 0.93);
+      ctx.quadraticCurveTo(shieldFrontX + 1.2, 0, shieldFrontX - 6.8, -halfSpan * 0.93);
       ctx.closePath();
       ctx.fillStyle = '#1E293B';
       ctx.fill();
       ctx.strokeStyle = '#020617';
-      ctx.lineWidth = 2.0;
+      ctx.lineWidth = 1.9;
       ctx.stroke();
 
       ctx.beginPath();
-      ctx.moveTo(shieldFrontX - 4.2, -halfSpan * 0.92);
-      ctx.quadraticCurveTo(shieldFrontX + 4.8, 0, shieldFrontX - 4.2, halfSpan * 0.92);
-      ctx.strokeStyle = '#94A3B8';
-      ctx.lineWidth = 2.2;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.moveTo(shieldFrontX - 5.2, -halfSpan * 0.65);
-      ctx.quadraticCurveTo(shieldFrontX + 3.2, 0, shieldFrontX - 5.2, halfSpan * 0.65);
-      ctx.strokeStyle = '#38BDF8';
+      ctx.moveTo(shieldFrontX - 4.3, -halfSpan * 0.92);
+      ctx.quadraticCurveTo(shieldFrontX + 4.3, 0, shieldFrontX - 4.3, halfSpan * 0.92);
+      ctx.strokeStyle = '#E2E8F0';
       ctx.lineWidth = 1.6;
       ctx.stroke();
 
-      ctx.fillStyle = '#BAE6FD';
-      ctx.strokeStyle = '#020617';
-      ctx.lineWidth = 1.2;
-      ctx.fillRect(shieldFrontX - 2.2, -4.5, 3.6, 9);
-      ctx.strokeRect(shieldFrontX - 2.2, -4.5, 3.6, 9);
+      ctx.beginPath();
+      ctx.moveTo(shieldFrontX - 2.2, -4.5);
+      ctx.quadraticCurveTo(shieldFrontX + 1.2, 0, shieldFrontX - 2.2, 4.5);
+      ctx.strokeStyle = '#BAE6FD';
+      ctx.lineWidth = 1.3;
+      ctx.stroke();
       ctx.restore();
     } else if (meleeKind === 'greatsword') {
       const drawKatana = (tsubaX: number, isSwinging: boolean) => {
@@ -1287,28 +1345,39 @@ export function drawCharacter(ctx: CanvasRenderingContext2D, params: CharacterRe
         drawHand(ctx, h2x, h2y, handR * 0.96, handColor);
       }
     } else {
-      // 小刀：刺擊時右手筆直前刺、左手後收保持平衡
+      // 小刀：輕巧弧形短刃斜握待機，刺擊時右手筆直前刺、左手後收（嚴格兩手）
       const thrust = attackAnimKind === 'knife' && attackAnimProgress > 0 ? Math.sin(attackAnimProgress * Math.PI) : 0;
-      const rx = bodyR * 1.05 + armSwing * 0.55 + thrust * 16;
+      const rx = bodyR * 1.04 + armSwing * 0.55 + thrust * 16;
       const ry = bodyR * 0.74 - thrust * bodyR * 0.42;
       const lx = bodyR * 0.83 - armSwing * 0.85 - thrust * 6;
       const ly = -bodyR * 0.78;
 
       ctx.save();
       ctx.translate(rx, ry);
-      ctx.rotate(-0.55 * (1 - thrust * 0.88));
+      ctx.rotate(-0.62 * (1 - thrust * 0.90));
       ctx.beginPath();
-      ctx.moveTo(0, -2.6);
-      ctx.quadraticCurveTo(8, -3.4, 15.5, 0.2);
-      ctx.quadraticCurveTo(8, 2.8, 0, 2.2);
+      ctx.moveTo(0, -2.5);
+      ctx.quadraticCurveTo(8, -3.2, 15.5, 0.2);
+      ctx.quadraticCurveTo(8, 2.7, 0, 2.1);
       ctx.closePath();
-      ctx.fillStyle = '#E2E8F0';
+      ctx.fillStyle = '#F8FAFC';
       ctx.fill();
       ctx.strokeStyle = '#020617';
       ctx.lineWidth = 1.6;
       ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(0.4, -2.2);
+      ctx.quadraticCurveTo(7.5, -2.8, 14.5, -0.1);
+      ctx.quadraticCurveTo(7.5, -0.5, 0.4, 0.1);
+      ctx.closePath();
       ctx.fillStyle = '#1E293B';
-      ctx.fillRect(-5, -2, 6, 4);
+      ctx.fill();
+      ctx.fillStyle = '#0F172A';
+      ctx.fillRect(-1.5, -3.3, 2, 6.6);
+      ctx.strokeRect(-1.5, -3.3, 2, 6.6);
+      ctx.fillStyle = '#1E293B';
+      ctx.fillRect(-6, -2, 4.5, 4);
+      ctx.strokeRect(-6, -2, 4.5, 4);
       ctx.restore();
 
       drawGrip(rx, ry, 1);
@@ -1325,17 +1394,21 @@ export function drawCharacter(ctx: CanvasRenderingContext2D, params: CharacterRe
       const lx = rx + handR * 0.7;
       const ly = ry - handR * 0.88;
 
-      ctx.fillStyle = '#0F172A';
+      ctx.fillStyle = '#1E293B';
       ctx.strokeStyle = '#020617';
-      ctx.lineWidth = 1.5;
-      ctx.fillRect(rx - 2, ry - 3, 20, 6);
-      ctx.strokeRect(rx - 2, ry - 3, 20, 6);
-      ctx.fillStyle = '#334155';
-      ctx.fillRect(rx + 1, ry - 1.8, 15, 3.2);
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.roundRect(rx - 1, ry - 2.6, 17.5, 5.2, 1.5);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#475569';
+      ctx.fillRect(rx + 1, ry - 1.8, 14, 2.2);
+      ctx.fillStyle = '#94A3B8';
+      ctx.fillRect(rx + 2, ry - 1.5, 11.5, 0.9);
 
       drawGrip(rx, ry, 1);
       drawGrip(lx, ly, -1);
-      drawMuzzleFlash(ctx, rx + 18, ry, flash);
+      drawMuzzleFlash(ctx, rx + 16.5, ry, flash);
     } else {
       const baseGunX = bodyR * 0.91;
       const rx = baseGunX + 3;
@@ -1346,45 +1419,90 @@ export function drawCharacter(ctx: CanvasRenderingContext2D, params: CharacterRe
       ctx.strokeStyle = '#020617';
       ctx.lineWidth = 1.5;
       if (gunKind === 'sniper') {
-        ctx.fillStyle = '#B45309';
-        ctx.fillRect(baseGunX - 2, -3.2, 16, 6.4);
-        ctx.strokeRect(baseGunX - 2, -3.2, 16, 6.4);
+        // 嚴格 90° 俯視：橘木護木＆托端 + 長鋼藍管 + 置中大型深藍鋼狙擊鏡 + 兩手
+        ctx.fillStyle = '#D97706';
+        ctx.beginPath();
+        ctx.roundRect(baseGunX - 2.5, -3.1, 18.5, 6.2, 1.8);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#F59E0B';
+        ctx.fillRect(baseGunX + 1, -1.6, 13, 1.4);
+
         ctx.fillStyle = '#1E3A5F';
-        ctx.fillRect(baseGunX + 10, -2.2, 25, 4.4);
-        ctx.strokeRect(baseGunX + 10, -2.2, 25, 4.4);
+        ctx.fillRect(baseGunX + 12, -1.9, 25, 3.8);
+        ctx.strokeRect(baseGunX + 12, -1.9, 25, 3.8);
+        ctx.fillStyle = '#64748B';
+        ctx.fillRect(baseGunX + 13, -1.2, 22, 1);
+        ctx.fillStyle = '#1E293B';
+        ctx.fillRect(baseGunX + 35, -2.5, 3, 5);
+        ctx.strokeRect(baseGunX + 35, -2.5, 3, 5);
+
+        drawGrip(rx, ry, 1);
+        drawGrip(lx, ly, -1);
+
+        // 置中頂置圓筒藍鋼狙擊鏡
         ctx.fillStyle = '#1E3A5F';
-        ctx.fillRect(baseGunX + 3, -3.8, 13, 5.2);
-        ctx.strokeRect(baseGunX + 3, -3.8, 13, 5.2);
-        ctx.fillStyle = '#38BDF8';
-        ctx.fillRect(baseGunX + 4.5, -2.4, 3, 2.4);
+        ctx.beginPath();
+        ctx.roundRect(baseGunX + 1.5, -3.5, 14, 7, 1.8);
+        ctx.fill();
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.roundRect(baseGunX + 11.5, -4.1, 4.8, 8.2, 1.5);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#93C5FD';
+        ctx.fillRect(baseGunX + 2.8, -2.1, 12, 1.3);
+        ctx.fillStyle = '#475569';
+        ctx.beginPath();
+        ctx.arc(baseGunX + 8.5, 0, 1.9, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
       } else if (gunKind === 'shotgun') {
-        ctx.fillStyle = '#B45309';
-        ctx.fillRect(baseGunX - 2, -3.2, 10, 6.4);
-        ctx.strokeRect(baseGunX - 2, -3.2, 10, 6.4);
-        ctx.fillStyle = '#1E3A5F';
-        ctx.fillRect(baseGunX + 7, -2.4, 21, 4.8);
-        ctx.strokeRect(baseGunX + 7, -2.4, 21, 4.8);
+        // 嚴格 90° 俯視：紅木托端 + 深鋼藍管機匣 + 橘木泵動護木 + 嚴格兩手
         ctx.fillStyle = '#C2410C';
-        ctx.fillRect(baseGunX + 10, -1.6, 8, 4.8);
-        ctx.strokeRect(baseGunX + 10, -1.6, 8, 4.8);
+        ctx.beginPath();
+        ctx.roundRect(baseGunX - 2.5, -3, 10, 6, 1.5);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = '#1E3A5F';
+        ctx.fillRect(baseGunX + 6.5, -2.3, 21.5, 4.6);
+        ctx.strokeRect(baseGunX + 6.5, -2.3, 21.5, 4.6);
+        ctx.fillStyle = '#64748B';
+        ctx.fillRect(baseGunX + 7.5, -1.5, 19, 1);
+
+        ctx.fillStyle = '#EA580C';
+        ctx.beginPath();
+        ctx.roundRect(baseGunX + 9.5, -3.1, 9.5, 6.2, 1.6);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#FDBA74';
+        ctx.fillRect(baseGunX + 10.8, -1.8, 7, 1.1);
+
+        drawGrip(rx, ry, 1);
+        drawGrip(lx, ly, -1);
       } else {
-        const receiver = ctx.createLinearGradient(0, -3.4, 0, 3.4);
-        receiver.addColorStop(0, '#788390');
-        receiver.addColorStop(0.35, '#414D59');
-        receiver.addColorStop(1, '#18232D');
+        // 嚴格 90° 俯視：鋼藍 M4 槍身 + 中央提把脊線 + 細長槍管 + 嚴格兩手
+        const receiver = ctx.createLinearGradient(0, -3.3, 0, 3.3);
+        receiver.addColorStop(0, '#64748B');
+        receiver.addColorStop(0.35, '#334155');
+        receiver.addColorStop(1, '#1E293B');
         ctx.fillStyle = receiver;
-        ctx.fillRect(baseGunX - 2, -3.4, 22, 6.8);
-        ctx.strokeRect(baseGunX - 2, -3.4, 22, 6.8);
+        ctx.fillRect(baseGunX - 2, -3.2, 22, 6.4);
+        ctx.strokeRect(baseGunX - 2, -3.2, 22, 6.4);
         ctx.fillStyle = '#26323D';
-        ctx.fillRect(baseGunX + 20, -1.65, 8, 3.3);
-        ctx.strokeRect(baseGunX + 20, -1.65, 8, 3.3);
-        ctx.fillStyle = '#AAB5BB';
-        ctx.fillRect(baseGunX + 6, -2.5, 9, 0.8);
+        ctx.fillRect(baseGunX + 20, -1.55, 8, 3.1);
+        ctx.strokeRect(baseGunX + 20, -1.55, 8, 3.1);
+        ctx.fillStyle = '#0F172A';
+        ctx.fillRect(baseGunX + 1.5, -1.2, 8.5, 2.4);
+        ctx.fillStyle = '#94A3B8';
+        ctx.fillRect(baseGunX + 2, -0.7, 7.5, 0.9);
+
+        drawGrip(rx, ry, 1);
+        drawGrip(lx, ly, -1);
       }
 
-      drawGrip(rx, ry, 1);
-      drawGrip(lx, ly, -1);
-      drawMuzzleFlash(ctx, baseGunX + (gunKind === 'sniper' ? 35 : 28), 0, flash);
+      drawMuzzleFlash(ctx, baseGunX + (gunKind === 'sniper' ? 38 : 28), 0, flash);
     }
     ctx.restore();
   }

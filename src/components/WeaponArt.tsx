@@ -19,20 +19,21 @@ export const WeaponIconSvg: React.FC<WeaponSvgProps> = ({
       return (
         <svg viewBox="0 0 64 64" className={className} fill="none">
           <g transform="rotate(34 32 32)">
-            {/* Curved tactical blade: dark spine + bright silver edge */}
+            {/* Classic Twilight Wars curved Bowie dagger: gunmetal spine + bright silver edge */}
             <path
-              d="M25 27 C37 26, 48 27, 56 32 C46 36, 36 37, 25 36 Z"
-              fill="#E2E8F0"
+              d="M25 27.5 C36 26.2, 47.5 27.2, 56.5 31.8 C47.5 36.4, 36 37.2, 25 35.8 Z"
+              fill="#F8FAFC"
               stroke="#020617"
               strokeWidth="2.4"
               strokeLinejoin="round"
             />
-            <path d="M25 27 C36 26, 47 27, 55 31.5 C45 30.5, 35 30.5, 25 31 Z" fill="#1E293B" />
-            {/* Guard */}
-            <rect x="22" y="25.5" width="4" height="12" rx="1.2" fill="#0F172A" stroke="#020617" strokeWidth="1.8" />
-            {/* Dark navy ergonomic handle */}
-            <rect x="8" y="27.5" width="15" height="8" rx="3" fill="#0F172A" stroke="#020617" strokeWidth="2.2" />
-            <rect x="10" y="29" width="11" height="4.5" rx="1.5" fill="#1E3A5F" />
+            <path d="M25.4 27.9 C36 26.7, 46.5 27.5, 55 31.5 C45 30.8, 35 30.9, 25.4 31.4 Z" fill="#1E293B" />
+            <path d="M26 28.4 C36 27.5, 45.5 28.2, 52.5 30.8" stroke="#64748B" strokeWidth="1.1" strokeLinecap="round" />
+            {/* Slim dark guard */}
+            <rect x="21.5" y="25.2" width="4" height="12.6" rx="1.3" fill="#0F172A" stroke="#020617" strokeWidth="1.9" />
+            {/* Dark steel-blue grip */}
+            <rect x="7.5" y="28" width="14.5" height="7.4" rx="2.8" fill="#0F172A" stroke="#020617" strokeWidth="2.2" />
+            <rect x="9.5" y="29.4" width="10.5" height="3.2" rx="1.2" fill="#334155" />
           </g>
         </svg>
       );
@@ -40,16 +41,18 @@ export const WeaponIconSvg: React.FC<WeaponSvgProps> = ({
     case 'claw':
       return (
         <svg viewBox="0 0 64 64" className={className} fill="none">
-          {/* Left gauntlet & 3 curved silver claws */}
-          <path d="M10 43 L27 42 L25 49 L12 49 Z" fill="#1E3A8A" stroke="#020617" strokeWidth="2.2" strokeLinejoin="round" />
-          <path d="M12 43 C11 31, 13 21, 16 14 C16 23, 16 33, 16 43 Z" fill="#E2E8F0" stroke="#020617" strokeWidth="1.8" />
-          <path d="M17 42 C17 29, 19 18, 22 11 C22 21, 21 32, 21 42 Z" fill="#F8FAFC" stroke="#020617" strokeWidth="1.8" />
-          <path d="M22 42 C23 31, 25 22, 27 16 C27 25, 26 34, 26 42 Z" fill="#CBD5E1" stroke="#020617" strokeWidth="1.8" />
-          {/* Right gauntlet & 3 curved silver claws */}
-          <path d="M37 42 L54 43 L52 49 L39 49 Z" fill="#1E3A8A" stroke="#020617" strokeWidth="2.2" strokeLinejoin="round" />
-          <path d="M38 42 C38 34, 37 25, 37 16 C39 22, 41 31, 42 42 Z" fill="#CBD5E1" stroke="#020617" strokeWidth="1.8" />
-          <path d="M43 42 C43 32, 42 21, 42 11 C45 18, 47 29, 47 42 Z" fill="#F8FAFC" stroke="#020617" strokeWidth="1.8" />
-          <path d="M48 43 C48 33, 48 23, 48 14 C51 21, 53 31, 52 43 Z" fill="#E2E8F0" stroke="#020617" strokeWidth="1.8" />
+          {/* Symmetrical V-angled dark-navy cuffs + 3 razor-thin curved gleaming silver talons */}
+          <path d="M10 43.5 L27 41.5 L25.2 49.5 L12.5 49.5 Z" fill="#1E3A8A" stroke="#020617" strokeWidth="2.2" strokeLinejoin="round" />
+          <path d="M12.5 43.5 L25 42.2" stroke="#60A5FA" strokeWidth="1.2" strokeLinecap="round" opacity="0.65" />
+          <path d="M12.2 43 C11 31, 12.8 20.5, 16 13.5 C16.2 22.8, 16 32.8, 16 43 Z" fill="#E2E8F0" stroke="#020617" strokeWidth="1.8" strokeLinejoin="round" />
+          <path d="M17.2 42.2 C16.8 29, 18.8 17.8, 22.2 10.8 C22.2 21, 21.2 31.8, 21.2 42.2 Z" fill="#F8FAFC" stroke="#020617" strokeWidth="1.8" strokeLinejoin="round" />
+          <path d="M22.2 41.8 C22.8 30.8, 24.8 21.5, 27.2 15.8 C27.2 24.8, 26.2 33.8, 26.2 41.8 Z" fill="#CBD5E1" stroke="#020617" strokeWidth="1.8" strokeLinejoin="round" />
+
+          <path d="M37 41.5 L54 43.5 L51.5 49.5 L38.8 49.5 Z" fill="#1E3A8A" stroke="#020617" strokeWidth="2.2" strokeLinejoin="round" />
+          <path d="M39 42.2 L51.5 43.5" stroke="#60A5FA" strokeWidth="1.2" strokeLinecap="round" opacity="0.65" />
+          <path d="M37.8 41.8 C37.8 33.8, 36.8 24.8, 36.8 15.8 C39.2 21.5, 41.2 30.8, 41.8 41.8 Z" fill="#CBD5E1" stroke="#020617" strokeWidth="1.8" strokeLinejoin="round" />
+          <path d="M42.8 42.2 C42.8 31.8, 41.8 21, 41.8 10.8 C45.2 17.8, 47.2 29, 46.8 42.2 Z" fill="#F8FAFC" stroke="#020617" strokeWidth="1.8" strokeLinejoin="round" />
+          <path d="M48 43 C48 32.8, 47.8 22.8, 48 13.5 C51.2 20.5, 53 31, 51.8 43 Z" fill="#E2E8F0" stroke="#020617" strokeWidth="1.8" strokeLinejoin="round" />
         </svg>
       );
 
@@ -101,15 +104,17 @@ export const WeaponIconSvg: React.FC<WeaponSvgProps> = ({
       return (
         <svg viewBox="0 0 64 64" className={className} fill="none">
           <g transform="rotate(24 32 32)">
-            {/* Tactical dark gunmetal/navy slide */}
-            <rect x="14" y="19" width="34" height="10" rx="2" fill="#0F172A" stroke="#020617" strokeWidth="2.4" />
-            <rect x="16" y="20.5" width="29" height="4.5" rx="1" fill="#334155" />
-            <rect x="16" y="25" width="30" height="3" fill="#1E293B" />
-            {/* Frame & trigger guard */}
-            <path d="M18 29 L42 29 L42 32.5 L31 32.5 L30 38 L22 38 L23 32 L18 32 Z" fill="#0F172A" stroke="#020617" strokeWidth="2" />
-            {/* Textured pistol grip */}
-            <path d="M16 29 L26 29 L23 47 L13 46 Z" fill="#020617" stroke="#020617" strokeWidth="2" />
-            <rect x="17" y="32.5" width="5.5" height="11" rx="1" fill="#1E293B" />
+            {/* Glossy steel-blue semi-auto pistol */}
+            <rect x="14" y="19.5" width="35" height="9.2" rx="2" fill="#1E293B" stroke="#020617" strokeWidth="2.3" />
+            <rect x="16" y="20.7" width="31" height="3.8" rx="1" fill="#475569" />
+            <rect x="17" y="21.2" width="28" height="1.5" rx="0.7" fill="#94A3B8" />
+            {/* Slide serrations */}
+            <path d="M18 22.5 V26.5 M20.5 22.5 V26.5 M23 22.5 V26.5" stroke="#020617" strokeWidth="1.2" />
+            {/* Trigger guard & frame */}
+            <path d="M18 28.7 L42 28.7 L42 32 L31.5 32 L30.5 37.5 L22.5 37.5 L23.5 31.8 L18 31.8 Z" fill="#0F172A" stroke="#020617" strokeWidth="1.9" />
+            {/* Steel-blue textured grip */}
+            <path d="M16 28.7 L25.5 28.7 L22.8 46.5 L13.5 45.5 Z" fill="#0F172A" stroke="#020617" strokeWidth="2.1" />
+            <rect x="17" y="32" width="5.2" height="11" rx="1" fill="#334155" />
           </g>
         </svg>
       );
@@ -118,20 +123,22 @@ export const WeaponIconSvg: React.FC<WeaponSvgProps> = ({
       return (
         <svg viewBox="0 0 64 64" className={className} fill="none">
           <g transform="rotate(26 32 32)">
-            {/* Barrel & front sight */}
-            <rect x="44" y="25.5" width="15" height="3.2" fill="#1E293B" stroke="#020617" strokeWidth="1.6" />
-            <path d="M48 25.5 L50 20 L52 25.5 Z" fill="#0F172A" stroke="#020617" strokeWidth="1.5" />
-            {/* Handguard & M4 Receiver */}
-            <rect x="20" y="23.5" width="26" height="7.5" rx="1.2" fill="#0F172A" stroke="#020617" strokeWidth="2" />
-            <rect x="33" y="24" width="12" height="6.5" rx="1" fill="#1E3A5F" stroke="#020617" strokeWidth="1.4" />
-            {/* Carry Handle */}
+            {/* Steel-blue M4 carbine barrel & triangle front sight */}
+            <rect x="44" y="25.6" width="15" height="3.1" fill="#334155" stroke="#020617" strokeWidth="1.6" />
+            <rect x="55.5" y="25.1" width="4" height="4.1" rx="0.6" fill="#1E293B" stroke="#020617" strokeWidth="1.3" />
+            <path d="M48 25.6 L50 20 L52 25.6 Z" fill="#1E293B" stroke="#020617" strokeWidth="1.5" />
+            {/* Handguard & M4 receiver with cool steel highlight */}
+            <rect x="20" y="23.5" width="26" height="7.4" rx="1.2" fill="#1E293B" stroke="#020617" strokeWidth="2" />
+            <rect x="33" y="24" width="12" height="6.4" rx="1" fill="#334155" stroke="#020617" strokeWidth="1.4" />
+            <line x1="21.5" y1="25" x2="43.5" y2="25" stroke="#64748B" strokeWidth="1.3" />
+            {/* Iconic flat-top carry handle */}
             <path d="M22 23.5 L24 18.5 L34 18.5 L35 23.5" fill="none" stroke="#020617" strokeWidth="3.2" strokeLinejoin="round" />
-            <path d="M22 23.5 L24 18.5 L34 18.5 L35 23.5" fill="none" stroke="#334155" strokeWidth="1.6" strokeLinejoin="round" />
-            {/* Stock */}
-            <path d="M4 23.5 L20 24 L20 30 L8 35 L4 33 Z" fill="#0F172A" stroke="#020617" strokeWidth="2" />
-            {/* Curved Magazine & Grip */}
-            <path d="M31 31 L36.5 31 L39 45 L33 46 Z" fill="#1E293B" stroke="#020617" strokeWidth="1.9" />
-            <path d="M21 31 L26 31 L23.5 42 L19 41 Z" fill="#0F172A" stroke="#020617" strokeWidth="1.8" />
+            <path d="M22 23.5 L24 18.5 L34 18.5 L35 23.5" fill="none" stroke="#475569" strokeWidth="1.6" strokeLinejoin="round" />
+            {/* Collapsible stock */}
+            <path d="M4 23.5 L20 24 L20 30 L8 35 L4 33 Z" fill="#1E293B" stroke="#020617" strokeWidth="2" />
+            {/* Curved magazine & grip */}
+            <path d="M31 30.9 L36.5 30.9 L39 45 L33 46 Z" fill="#334155" stroke="#020617" strokeWidth="1.9" />
+            <path d="M21 30.9 L26 30.9 L23.5 42 L19 41 Z" fill="#1E293B" stroke="#020617" strokeWidth="1.8" />
           </g>
         </svg>
       );
@@ -140,23 +147,26 @@ export const WeaponIconSvg: React.FC<WeaponSvgProps> = ({
       return (
         <svg viewBox="0 0 64 64" className={className} fill="none">
           <g transform="rotate(24 32 32)">
-            {/* Long dark blue-steel barrel */}
-            <rect x="30" y="24.5" width="29" height="3.6" rx="1" fill="#1E3A5F" stroke="#020617" strokeWidth="1.8" />
-            {/* Wooden Rifle Stock & Forend */}
+            {/* Long slender dark steel-blue barrel */}
+            <rect x="30" y="24.4" width="29.5" height="3.5" rx="1" fill="#1E3A5F" stroke="#020617" strokeWidth="1.8" />
+            <line x1="31" y1="25.3" x2="58.5" y2="25.3" stroke="#64748B" strokeWidth="1" />
+            {/* Classic warm orange-amber wooden rifle stock & forend */}
             <path
-              d="M4 28 L17 26 L38 26 L38 31.5 L22 32 L18 40 L14 39 L16 33 L7 38 L4 35 Z"
-              fill="#B45309"
+              d="M4 28 L17 26 L39 26 L39 31.4 L22 32 L18 40 L14 39 L16 33 L7 38 L4 35 Z"
+              fill="#D97706"
               stroke="#020617"
               strokeWidth="2.1"
               strokeLinejoin="round"
             />
-            <rect x="24" y="25" width="13" height="5" fill="#0F172A" />
-            {/* Prominent Blue-Steel Magnified Scope */}
-            <rect x="20" y="15.5" width="20" height="5.8" rx="1.6" fill="#1E3A5F" stroke="#020617" strokeWidth="1.9" />
-            <circle cx="20.5" cy="18.4" r="3.1" fill="#38BDF8" stroke="#020617" strokeWidth="1.5" />
-            <circle cx="40" cy="18.4" r="3.3" fill="#38BDF8" stroke="#020617" strokeWidth="1.5" />
-            <rect x="24.5" y="21.2" width="2.8" height="3.8" fill="#0F172A" />
-            <rect x="33.5" y="21.2" width="2.8" height="3.8" fill="#0F172A" />
+            <line x1="16" y1="27.3" x2="37" y2="27.3" stroke="#F59E0B" strokeWidth="1.4" strokeLinecap="round" />
+            <rect x="24" y="24.9" width="13" height="5" fill="#1E293B" />
+            {/* Prominent dark steel-blue telescopic scope & twin rings */}
+            <rect x="24.5" y="21" width="2.8" height="4" fill="#0F172A" />
+            <rect x="33.5" y="21" width="2.8" height="4" fill="#0F172A" />
+            <rect x="19.5" y="15.2" width="21" height="6" rx="1.8" fill="#1E3A5F" stroke="#020617" strokeWidth="1.9" />
+            <line x1="21" y1="16.8" x2="39" y2="16.8" stroke="#93C5FD" strokeWidth="1.3" strokeLinecap="round" />
+            <circle cx="20" cy="18.2" r="3.2" fill="#38BDF8" stroke="#020617" strokeWidth="1.5" />
+            <circle cx="40.5" cy="18.2" r="3.5" fill="#38BDF8" stroke="#020617" strokeWidth="1.5" />
           </g>
         </svg>
       );
@@ -165,14 +175,16 @@ export const WeaponIconSvg: React.FC<WeaponSvgProps> = ({
       return (
         <svg viewBox="0 0 64 64" className={className} fill="none">
           <g transform="rotate(24 32 32)">
-            {/* Dark steel barrel & tube */}
-            <rect x="24" y="22.5" width="33" height="4.2" rx="1" fill="#1E3A5F" stroke="#020617" strokeWidth="1.9" />
-            {/* Receiver */}
-            <rect x="16" y="22.5" width="16" height="8" rx="1.5" fill="#0F172A" stroke="#020617" strokeWidth="2.1" />
-            {/* Warm Wood Pump Forend */}
-            <rect x="33" y="26.5" width="15" height="5.5" rx="1.5" fill="#C2410C" stroke="#020617" strokeWidth="2" />
-            {/* Classic Wooden Stock */}
-            <path d="M3 29 L17 24.5 L18 31 L8 39 L3 36 Z" fill="#B45309" stroke="#020617" strokeWidth="2.1" strokeLinejoin="round" />
+            {/* Dark steel-blue barrel & underbarrel tube */}
+            <rect x="24" y="22.4" width="33.5" height="4.2" rx="1" fill="#1E3A5F" stroke="#020617" strokeWidth="1.9" />
+            <line x1="25" y1="23.4" x2="56.5" y2="23.4" stroke="#64748B" strokeWidth="1" />
+            {/* Steel receiver */}
+            <rect x="16" y="22.4" width="16" height="7.8" rx="1.5" fill="#1E293B" stroke="#020617" strokeWidth="2.1" />
+            {/* Warm reddish-orange wooden pump forend */}
+            <rect x="33" y="26.4" width="15" height="5.4" rx="1.5" fill="#EA580C" stroke="#020617" strokeWidth="2" />
+            <path d="M36 27 V31 M39.5 27 V31 M43 27 V31" stroke="#9A3412" strokeWidth="1.2" />
+            {/* Classic reddish-amber wooden buttstock */}
+            <path d="M3 29 L17 24.4 L18 31 L8 39 L3 36 Z" fill="#C2410C" stroke="#020617" strokeWidth="2.1" strokeLinejoin="round" />
           </g>
         </svg>
       );
@@ -180,25 +192,24 @@ export const WeaponIconSvg: React.FC<WeaponSvgProps> = ({
     case 'shield':
       return (
         <svg viewBox="0 0 64 64" className={className} fill="none">
-          {/* Outer armored ballistic shield body */}
-          <rect
-            x="16"
-            y="8"
-            width="32"
-            height="48"
-            rx="7"
-            fill="#0F172A"
-            stroke="#64748B"
+          {/* Sleek tapered hexagonal glossy dark steel-slate shield with silver rim & diagonal glass sheen */}
+          <path
+            d="M17 13 L32 8 L47 13 L45 45 L32 56 L19 45 Z"
+            fill="#1E293B"
+            stroke="#020617"
             strokeWidth="2.6"
+            strokeLinejoin="round"
           />
-          <rect x="20" y="12" width="24" height="40" rx="4" fill="#1E293B" stroke="#38BDF8" strokeWidth="1.8" />
-          {/* Ballistic visor viewport */}
-          <rect x="23" y="16" width="18" height="8" rx="2" fill="#020617" stroke="#94A3B8" strokeWidth="1.5" />
-          <rect x="25" y="18" width="14" height="3.8" rx="1" fill="#BAE6FD" />
-          {/* Reinforcement bar & rivets */}
-          <line x1="23" y1="32" x2="41" y2="32" stroke="#475569" strokeWidth="2.4" strokeLinecap="round" />
-          <circle cx="25" cy="43" r="2" fill="#94A3B8" stroke="#020617" strokeWidth="1.2" />
-          <circle cx="39" cy="43" r="2" fill="#94A3B8" stroke="#020617" strokeWidth="1.2" />
+          <path
+            d="M20 15.2 L32 11.2 L44 15.2 L42.2 43.2 L32 52.2 L21.8 43.2 Z"
+            fill="#334155"
+            stroke="#CBD5E1"
+            strokeWidth="2.2"
+            strokeLinejoin="round"
+          />
+          <path d="M22.5 19 L39.5 36" stroke="#E2E8F0" strokeWidth="2.8" strokeLinecap="round" opacity="0.7" />
+          <path d="M21 24 L34 37" stroke="#94A3B8" strokeWidth="1.6" strokeLinecap="round" opacity="0.5" />
+          <line x1="25.5" y1="15" x2="38.5" y2="15" stroke="#BAE6FD" strokeWidth="1.8" strokeLinecap="round" opacity="0.8" />
         </svg>
       );
   }
